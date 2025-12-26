@@ -1,0 +1,136 @@
+* {
+    margin: 0%;
+    padding: 0%;
+    justify-content: center;
+}
+
+header {
+    background-color: #1A1A1A;
+    justify-content: center;
+    padding: 30px;
+    align-items: center;
+    border: 2px solid darksalmon;
+}
+
+.heading {
+    justify-content: center;
+    color: darksalmon;
+    font-family: sans-serif;
+    text-transform: uppercase;
+    font-size: 18px;
+    padding-left: 40px;
+}
+
+nav {
+    display: flex;
+    gap: 1000px;
+}
+
+ul,
+li {
+    display: flex;
+    margin-left: 20px;
+    margin-right: 20px;
+    text-align: center;
+}
+
+.nav-links,
+a {
+    text-decoration: none;
+    color: white;
+    flex: 1;
+    font-size: 17px;
+}
+
+.nav-links,
+a:hover {
+    color: darksalmon;
+    font-size: 21px;
+}
+
+.page {
+    height: 150px;
+    width: 100%;
+    background-color: #212218;
+}
+
+.page,
+.headingf {
+    color: #FFFFFF;
+    text-transform: uppercase;
+    text-align: center;
+    margin-top: 20px;
+    font-weight: 600;
+    font-family: "Poppins", Sans-serif;
+    font-size: 32px;
+}
+
+.headingf {
+    margin-top: 40px;
+}
+
+.image {
+    height: 789;
+    width: 600;
+    text-align: right;
+    margin: 60px;
+}
+
+.mainimgtext {
+    display: flex;
+}
+
+.text {
+    margin: 95px;
+    font-size: 20px;
+}
+
+.headingh1 {
+    font-family: sans-serif;
+    font-weight: bold;
+    font-size: 24px;
+}
+
+.footer1 {
+    background-color: #1A1A1A;
+    width: 150%;
+    height: 120px;
+    border: 2px solid darksalmon;
+}
+
+.social a {
+    margin-left: 14px;
+    margin-right: 14px;
+    text-decoration: none;
+    color: white;
+    font-size: 22px;
+}
+
+.social a:hover {
+    color: darksalmon;
+    font-size: 20px;
+}
+
+.social {
+    padding-left: 20rem;
+    justify-content: center;
+    text-align: center;
+}
+
+.copyright {
+    text-align: center;
+    background: #212218;
+    color: #aaa;
+    padding: 10px;
+    font-size: 14px;
+}
+
+.logof {
+    justify-content: center;
+    color: darksalmon;
+    font-family: sans-serif;
+    text-transform: uppercase;
+    font-size: 19px;
+    padding-left: 40px;
+    margin-top: 40px;
+}
